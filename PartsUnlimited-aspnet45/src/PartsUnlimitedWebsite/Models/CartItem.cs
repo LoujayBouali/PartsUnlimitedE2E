@@ -5,7 +5,7 @@ namespace PartsUnlimited.Models
 {
     public class CartItem : ILineItem
     {
-        //Premier Changement by loujay
+        //Deuxième Changement by loujay
         [Key]
         public int CartItemId { get; set; }
 
